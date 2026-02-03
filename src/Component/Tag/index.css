@@ -1,0 +1,21 @@
+.tagList {
+  margin-right: 15px;
+  margin-bottom: 10px;
+  list-style-type: none;
+}
+
+.active {
+  background-color: #f3aa4e;
+  border: 1px solid #f3aa4e;
+}
+
+.tagButton {
+  background-color: transparent;
+  color: #ffffff;
+  padding: 5px 8px;
+  border: 1px solid #f1f5f9;
+  font-style: 18px;
+  font-family: 'Roboto';
+  font-weight: bold;
+  cursor: pointer;
+}

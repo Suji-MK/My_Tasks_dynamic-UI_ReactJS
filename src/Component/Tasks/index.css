@@ -1,0 +1,29 @@
+.taskList {
+  background-color: #323f4b;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 10px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.tagName {
+  color: #ffffff;
+  font-size: 24px;
+  font-family: 'Roboto';
+  font-weight: 600;
+}
+
+.taskTag {
+  background-color: #f3aa4e;
+  color: #475569;
+  padding: 10px;
+  border-style: none;
+  border-radius: 5px;
+  font-size: 14px;
+  font-family: 'Roboto';
+  font-weight: bold;
+  align-self: center;
+  cursor: pointer;
+}

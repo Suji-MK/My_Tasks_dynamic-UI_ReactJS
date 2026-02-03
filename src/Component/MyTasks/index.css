@@ -1,0 +1,120 @@
+.inputFieldContainer {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.title {
+  color: #f1f5f9;
+  font-size: 24px;
+  font-family: 'Roboto';
+}
+
+.input-field {
+  background-color: #f1f5f9;
+  color: #64748b;
+  height: 45px;
+  padding: 0px 5px;
+  font-size: 18px;
+  font-family: 'Roboto';
+  margin: 10px 0px;
+  border-radius: 5px;
+  outline: none;
+}
+
+.app-container {
+  height: 100vh;
+  display: flex;
+}
+
+@media (max-width: 576px) {
+  .app-container {
+    flex-direction: column;
+  }
+}
+
+.taskcreating-con{
+  background-color: #1a171d;
+  width: 30%;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+@media (max-width: 576px) {
+  .taskcreating-con{
+    height: 40vh;
+    width: 100%;
+  }
+}
+
+.main-heading {
+  color: #f3aa4e;
+  font-size: 36px;
+  font-family: 'Roboto';
+  font-weight: 600;
+  align-self: flex-start;
+}
+
+.form-container {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.submit-button {
+  background-color: #f3aa4e;
+  color: #ffffff;
+  width: 120px;
+  padding: 10px;
+  border-radius: 5px;
+  border-style: none;
+  font-size: 18px;
+  font-family: 'Roboto';
+  font-weight: bold;
+  align-self: center;
+  cursor: pointer;
+}
+
+.created-tasks {
+  background-color: #000000;
+  width: 70%;
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+@media (max-width: 576px) {
+  .created-tasks {
+    height: 60vh;
+    width: 100%;
+    overflow-y: auto;
+  }
+}
+
+.heading {
+  color: #ffffff;
+  font-size: 24px;
+  font-family: 'Roboto';
+  font-weight: 500;
+}
+
+.tag-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  padding-left: 0;
+}
+
+.my-tasks {
+  height: 100%;
+  padding-left: 0;
+  overflow-y: auto;
+}
+
+.no-task {
+  color: #f1f5f9;
+  font-size: 24px;
+  font-family: 'Roboto';
+  align-self: center;
+}
